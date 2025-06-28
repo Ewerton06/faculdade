@@ -1,0 +1,267 @@
+/* Reset básico para remover margens e preenchimentos padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+}
+
+/* Estilos Globais do Body */
+body {
+    font-family: Arial, sans-serif; /* Fonte padrão */
+    line-height: 1.6;
+    color: #333; /* Cor de texto principal */
+    background-color: #f4f4f4; /* Cor de fundo suave */
+    padding-top: 60px; /* Espaço para o header fixo */
+}
+
+/* Estilo para contêineres que centralizam o conteúdo */
+.container {
+    max-width: 960px; /* Largura máxima do conteúdo */
+    margin: 0 auto; /* Centraliza o contêiner */
+    padding: 20px;
+}
+
+/* Estilos do Header e Navegação */
+.header {
+    background-color: #333; /* Cor de fundo do cabeçalho */
+    color: #fff; /* Cor do texto do cabeçalho */
+    padding: 15px 0;
+    position: fixed; /* Fixa o cabeçalho no topo */
+    width: 100%; /* Ocupa a largura total */
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Garante que o cabeçalho fique acima de outros elementos */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Sombra para destaque */
+}
+
+.container-header {
+    max-width: 960px; /* Largura máxima para o conteúdo do header */
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex; /* Usa flexbox para alinhar logo e menu */
+    justify-content: space-between; /* Espaça logo e menu */
+    align-items: center; /* Alinha verticalmente */
+}
+
+.header .logo {
+    font-size: 1.8em; /* Tamanho do logo */
+    margin: 0;
+    color: #fff; /* Cor do texto do logo */
+}
+
+.nav-menu ul {
+    list-style: none; /* Remove marcadores de lista */
+    display: flex; /* Coloca os itens do menu em linha */
+}
+
+.nav-menu ul li {
+    margin-left: 20px; /* Espaçamento entre os itens do menu */
+}
+
+.nav-menu ul li a {
+    color: #fff; /* Cor dos links do menu */
+    text-decoration: none; /* Remove sublinhado dos links */
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s ease; /* Transição suave para o hover */
+}
+
+.nav-menu ul li a:hover {
+    color: #f0a02e; /* Cor do link ao passar o mouse */
+}
+
+/* Estilos das Seções de Conteúdo */
+.section {
+    padding: 80px 0; /* Espaçamento interno superior e inferior */
+    border-bottom: 1px solid #eee; /* Linha divisória entre seções */
+}
+
+.section:last-of-type {
+    border-bottom: none; /* Remove a linha da última seção */
+}
+
+.section h2 {
+    font-size: 2.5em; /* Tamanho do título da seção */
+    text-align: center;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* Estilo para seções com fundo claro alternado */
+.bg-light {
+    background-color: #f9f9f9;
+}
+
+/* Estilos específicos para o Portfólio Grid */
+.portfolio-grid {
+    display: grid; /* Usa CSS Grid para o layout do portfólio */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Colunas responsivas */
+    gap: 30px; /* Espaçamento entre os itens do grid */
+    margin-top: 30px;
+}
+
+.portfolio-item {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease; /* Efeito hover */
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px); /* Item sobe um pouco no hover */
+}
+
+.portfolio-item h3 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.portfolio-item p {
+    margin-bottom: 15px;
+}
+
+.portfolio-item a {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.portfolio-item a:hover {
+    background-color: #0056b3;
+}
+
+.portfolio-note {
+    text-align: center;
+    margin-top: 40px;
+    font-style: italic;
+    color: #666;
+}
+
+.portfolio-note a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.portfolio-note a:hover {
+    text-decoration: underline;
+}
+
+/* Estilos do Formulário de Contato */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block; /* Cada label em uma nova linha */
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%; /* Ocupa a largura total do contêiner */
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group textarea:focus {
+    border-color: #007bff; /* Borda azul ao focar */
+    outline: none; /* Remove o contorno padrão do navegador */
+}
+
+.btn-submit {
+    display: block; /* Botão ocupa a largura total */
+    width: 100%;
+    padding: 15px;
+    background-color: #28a745; /* Cor verde para o botão */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-submit:hover {
+    background-color: #218838; /* Cor verde mais escura ao passar o mouse */
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #777;
+}
+
+/* Estilos do Rodapé */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+}
+
+.footer .social-links a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.footer .social-links a:hover {
+    color: #f0a02e;
+}
+
+/* === Media Queries para Responsividade Básica === */
+/* Ajustes para telas menores (smartphones) */
+@media screen and (max-width: 768px) {
+    .container-header {
+        flex-direction: column; /* Empilha logo e menu em telas pequenas */
+        text-align: center;
+    }
+
+    .nav-menu ul {
+        flex-direction: column; /* Links do menu empilhados */
+        margin-top: 15px;
+    }
+
+    .nav-menu ul li {
+        margin: 5px 0; /* Espaçamento vertical para links empilhados */
+    }
+
+    .section {
+        padding: 60px 0; /* Reduz padding em telas pequenas */
+    }
+
+    .section h2 {
+        font-size: 2em; /* Reduz tamanho do título */
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr; /* Uma coluna em telas muito pequenas */
+    }
+    }
